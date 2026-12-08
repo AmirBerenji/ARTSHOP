@@ -1,0 +1,8 @@
+node_modules/
+dist/
+shots/
+.taste-skill/
+.vite/
+*.log
+.env
+.env.*
