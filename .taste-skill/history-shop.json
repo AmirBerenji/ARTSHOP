@@ -1,0 +1,28 @@
+{
+ "photos": [
+  {
+   "trade": "shop",
+   "draft": true,
+   "lead": null,
+   "ids": [
+    "d88",
+    "c823",
+    "m61777177"
+   ],
+   "sections": [
+    "detail",
+    "detail",
+    "texture",
+    "texture",
+    "paper",
+    "paper",
+    "hands",
+    "hands"
+   ],
+   "seed": "zdhd0e",
+   "at": "2026-12-05T15:40:04.900Z"
+  }
+ ],
+ "palettes": [],
+ "types": []
+}

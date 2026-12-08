@@ -1,0 +1,29 @@
+{
+ "photos": [
+  {
+   "trade": "studio",
+   "draft": true,
+   "lead": null,
+   "ids": [
+    "d88",
+    "c823",
+    "c826",
+    "c734"
+   ],
+   "sections": [
+    "detail",
+    "detail",
+    "texture",
+    "texture",
+    "paper",
+    "paper",
+    "hands",
+    "hands"
+   ],
+   "seed": "4b7jr3",
+   "at": "2026-12-05T15:40:05.600Z"
+  }
+ ],
+ "palettes": [],
+ "types": []
+}

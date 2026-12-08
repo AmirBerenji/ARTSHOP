@@ -1,0 +1,266 @@
+{
+ "url": "http://127.0.0.1:5300/index.html",
+ "views": {
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 76,
+   "scrollHeight": 5489,
+   "screens": 6.1,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero",
+     "top": 0,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "visit",
+     "cls": "section visit",
+     "top": 900,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 900
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "div",
+     "id": "",
+     "cls": "marquee",
+     "top": 1800,
+     "h": 252,
+     "hScreens": 0.28,
+     "offGrid": 252,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1800
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "gifts",
+     "cls": "section section--alt gifts",
+     "top": 2052,
+     "h": 1355,
+     "hScreens": 1.51,
+     "offGrid": 455,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 2052
+      },
+      {
+       "file": "desktop-sec-04-b.jpg",
+       "scrollY": 2507
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "packaging",
+     "cls": "section packaging",
+     "top": 3406,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 3406
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "contact",
+     "cls": "section band inquiry",
+     "top": 4306,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 4306
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "footer",
+     "id": "footer",
+     "cls": "footer",
+     "top": 5206,
+     "h": 283,
+     "hScreens": 0.31,
+     "offGrid": 283,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 4589,
+       "cutTop": 617,
+       "height": 283
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  },
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "navH": 68,
+   "scrollHeight": 7001,
+   "screens": 8.3,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero",
+     "top": 0,
+     "h": 1022,
+     "hScreens": 1.21,
+     "offGrid": 178,
+     "tiles": [
+      {
+       "file": "mobile-sec-01-a.jpg",
+       "scrollY": 0
+      },
+      {
+       "file": "mobile-sec-01-b.jpg",
+       "scrollY": 178
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "visit",
+     "cls": "section visit",
+     "top": 1022,
+     "h": 875,
+     "hScreens": 1.04,
+     "offGrid": 31,
+     "tiles": [
+      {
+       "file": "mobile-sec-02-a.jpg",
+       "scrollY": 1022
+      },
+      {
+       "file": "mobile-sec-02-b.jpg",
+       "scrollY": 1053
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "gifts",
+     "cls": "section section--alt gifts",
+     "top": 1897,
+     "h": 2324,
+     "hScreens": 2.75,
+     "offGrid": 636,
+     "tiles": [
+      {
+       "file": "mobile-sec-03-a.jpg",
+       "scrollY": 1897
+      },
+      {
+       "file": "mobile-sec-03-b.jpg",
+       "scrollY": 2741
+      },
+      {
+       "file": "mobile-sec-03-c.jpg",
+       "scrollY": 3377
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "packaging",
+     "cls": "section packaging",
+     "top": 4221,
+     "h": 1116,
+     "hScreens": 1.32,
+     "offGrid": 272,
+     "tiles": [
+      {
+       "file": "mobile-sec-04-a.jpg",
+       "scrollY": 4221
+      },
+      {
+       "file": "mobile-sec-04-b.jpg",
+       "scrollY": 4493
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "contact",
+     "cls": "section band inquiry",
+     "top": 5337,
+     "h": 1192,
+     "hScreens": 1.41,
+     "offGrid": 348,
+     "tiles": [
+      {
+       "file": "mobile-sec-05-a.jpg",
+       "scrollY": 5337
+      },
+      {
+       "file": "mobile-sec-05-b.jpg",
+       "scrollY": 5685
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "footer",
+     "id": "footer",
+     "cls": "footer",
+     "top": 6529,
+     "h": 472,
+     "hScreens": 0.56,
+     "offGrid": 472,
+     "tiles": [
+      {
+       "file": "mobile-sec-06-a.jpg",
+       "scrollY": 6157,
+       "cutTop": 372,
+       "height": 472
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-12-05T16:08:53.682Z"
+}

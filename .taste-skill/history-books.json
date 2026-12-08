@@ -1,0 +1,29 @@
+{
+ "photos": [
+  {
+   "trade": "books",
+   "draft": true,
+   "lead": null,
+   "ids": [
+    "d183",
+    "d184",
+    "c822",
+    "c877"
+   ],
+   "sections": [
+    "detail",
+    "detail",
+    "texture",
+    "texture",
+    "paper",
+    "paper",
+    "hands",
+    "hands"
+   ],
+   "seed": "i72jly",
+   "at": "2026-12-05T15:40:05.305Z"
+  }
+ ],
+ "palettes": [],
+ "types": []
+}
